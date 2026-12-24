@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">CampusBite</string>
+    <color name="forest">#075A43</color>
+    <color name="paper">#F8F9F4</color>
+    <color name="mint">#D8F5E3</color>
+    <style name="Theme.CampusBite" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/forest</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/forest</item>
+        <item name="colorSecondaryContainer">@color/mint</item>
+        <item name="colorOnSecondaryContainer">#07372A</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="Theme.CampusBite.Start" parent="Theme.CampusBite">
+        <item name="android:windowBackground">@color/forest</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

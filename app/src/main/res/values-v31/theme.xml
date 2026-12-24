@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.CampusBite.Start" parent="Theme.CampusBite">
+        <item name="android:windowSplashScreenBackground">@color/forest</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/logo</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

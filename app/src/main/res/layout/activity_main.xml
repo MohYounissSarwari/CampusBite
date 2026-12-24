@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root" android:orientation="vertical"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <ScrollView android:id="@+id/scroll" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true"
+        android:saveEnabled="false" android:scrollbars="none">
+        <LinearLayout android:id="@+id/content" android:orientation="vertical"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:focusableInTouchMode="true" android:descendantFocusability="beforeDescendants"/>
+    </ScrollView>
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/nav" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="#FFFFFF" android:saveEnabled="false"
+        app:labelVisibilityMode="labeled" app:menu="@menu/tabs"/>
+</LinearLayout>

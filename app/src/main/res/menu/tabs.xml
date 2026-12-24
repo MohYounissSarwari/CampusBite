@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu" android:icon="@drawable/ic_menu" android:title="Menu"/>
+    <item android:id="@+id/bag" android:icon="@drawable/ic_bag" android:title="Bag"/>
+    <item android:id="@+id/orders" android:icon="@drawable/ic_orders" android:title="Orders"/>
+    <item android:id="@+id/staff" android:icon="@drawable/ic_staff" android:title="Staff"/>
+</menu>
